@@ -76,6 +76,7 @@ const SHARDS = (() => {
 
 /** Shown until (or if) the backend's live plans load. */
 const FALLBACK_PLANS: Plan[] = [
+  { code: 'daily', name: 'Daily pass', interval: 'DAY', currency: 'KES', price: '29.00', duration_days: 1 },
   { code: 'weekly', name: 'Weekly', interval: 'WEEK', currency: 'KES', price: '149.00', duration_days: 7 },
   { code: 'monthly', name: 'Monthly', interval: 'MONTH', currency: 'KES', price: '459.00', duration_days: 30 },
 ];
@@ -137,6 +138,9 @@ export class HomeComponent implements OnInit {
   per(p: Plan): string {
     return { DAY: 'for 24 hours', WEEK: 'a week', MONTH: 'a month' }[p.interval] ?? '';
   }
+
+  /** The lowest-priced plan, for "From ..." under the hero (the daily pass today). */
+  cheapest = computed(() => this.plans().reduce((a, b) => (Number(b.price) < Number(a.price) ? b : a)));
 
   cheapestPerDay = computed(() => {
     const per = this.plans().map((p) => Number(p.price) / (p.duration_days ?? ({ DAY: 1, WEEK: 7, MONTH: 30 }[p.interval] ?? 30)));

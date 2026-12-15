@@ -32,7 +32,9 @@
         <a class="btn" href="#download">Download Blendy Play@if (release(); as r) { {{ r.version }}}</a>
         <a class="btn ghost" href="#screenshots">See it in action</a>
       </div>
-      <p class="from">From {{ money(plans()[0].price, plans()[0].currency) }} {{ per(plans()[0]) }}, paid with M-Pesa.</p>
+      @if (cheapest(); as c) {
+        <p class="from">From {{ money(c.price, c.currency) }} {{ per(c) }}, paid with M-Pesa.</p>
+      }
     </div>
   </section>
 
