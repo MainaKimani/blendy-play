@@ -118,6 +118,7 @@ export class HomeComponent implements OnInit {
     return { h: pad(Math.floor(left / 3600)), m: pad(Math.floor(left / 60) % 60), s: pad(left % 60) };
   });
   kinds = ['Blockbusters', 'Series', 'Kids & family', 'Anime', 'Documentaries'];
+  footballKinds = ['Live now', 'Fixtures by date', 'Every round', 'Key moments', 'Match stats'];
   money = money;
   day = day;
   homePath = homePath;
@@ -266,7 +267,7 @@ export class HomeComponent implements OnInit {
   ngOnInit(): void {
     this.auth.ensureMe();
     this.readReferral();
-    firstValueFrom(this.http.get<Record<string, { src: string; caption: string }[]>>('/screenshots/screenshots-172.json'))
+    firstValueFrom(this.http.get<Record<string, { src: string; caption: string }[]>>('/screenshots/screenshots-180.json'))
       .then((s) => this.shots.set(s))
       .catch(() => {});
     this.api.plans().then((p) => p.length && this.plans.set(p)).catch(() => {});

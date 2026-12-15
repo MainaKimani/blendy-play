@@ -1,0 +1,176 @@
+{
+  "phone": [
+    {
+      "src": "screenshots/phone-welcome-180.webp",
+      "caption": "Welcome: create an account or sign in"
+    },
+    {
+      "src": "screenshots/phone-register-180.webp",
+      "caption": "Create your account, with a referral code if you have one"
+    },
+    {
+      "src": "screenshots/phone-verify-180.webp",
+      "caption": "Confirm your email with a 4-digit code"
+    },
+    {
+      "src": "screenshots/phone-key-180.webp",
+      "caption": "Optional: create a server key to sync across your devices"
+    },
+    {
+      "src": "screenshots/phone-plans-180.webp",
+      "caption": "Choose a plan and pay with M-Pesa"
+    },
+    {
+      "src": "screenshots/phone-home-180.webp",
+      "caption": "Choose Football or Movies and shows; the one you used last is lit"
+    },
+    {
+      "src": "screenshots/phone-football-180.webp",
+      "caption": "Football: what’s live now and today’s fixtures"
+    },
+    {
+      "src": "screenshots/phone-match-180.webp",
+      "caption": "A match: live score, key moments and stats, and Watch when there’s a stream"
+    },
+    {
+      "src": "screenshots/phone-league-180.webp",
+      "caption": "A league’s whole round, by day"
+    },
+    {
+      "src": "screenshots/phone-listing-trending-180.webp",
+      "caption": "Browse what’s trending, with no ads"
+    },
+    {
+      "src": "screenshots/phone-listing-awards-180.webp",
+      "caption": "Award-winning films and shows"
+    },
+    {
+      "src": "screenshots/phone-subscription-180.webp",
+      "caption": "Your subscription at a glance"
+    },
+    {
+      "src": "screenshots/phone-ending-180.webp",
+      "caption": "A reminder before your plan ends, with one-tap renew"
+    },
+    {
+      "src": "screenshots/phone-renew-180.webp",
+      "caption": "Renew in one tap: your plan and M-Pesa number are ready"
+    }
+  ],
+  "tv": [
+    {
+      "src": "screenshots/tv-welcome-180.webp",
+      "caption": "Welcome: create an account or sign in"
+    },
+    {
+      "src": "screenshots/tv-register-180.webp",
+      "caption": "Create your account, with a referral code if you have one"
+    },
+    {
+      "src": "screenshots/tv-verify-180.webp",
+      "caption": "Confirm your email with a 4-digit code"
+    },
+    {
+      "src": "screenshots/tv-key-180.webp",
+      "caption": "Optional: create a server key to sync across your devices"
+    },
+    {
+      "src": "screenshots/tv-plans-180.webp",
+      "caption": "Choose a plan and pay with M-Pesa"
+    },
+    {
+      "src": "screenshots/tv-home-180.webp",
+      "caption": "Choose Football or Movies and shows; the one you used last is lit"
+    },
+    {
+      "src": "screenshots/tv-football-180.webp",
+      "caption": "Football: what’s live now and today’s fixtures"
+    },
+    {
+      "src": "screenshots/tv-match-180.webp",
+      "caption": "A match: live score, key moments and stats, and Watch when there’s a stream"
+    },
+    {
+      "src": "screenshots/tv-league-180.webp",
+      "caption": "A league’s whole round, by day"
+    },
+    {
+      "src": "screenshots/tv-listing-trending-180.webp",
+      "caption": "Browse what’s trending, with no ads"
+    },
+    {
+      "src": "screenshots/tv-listing-awards-180.webp",
+      "caption": "Award-winning films and shows"
+    },
+    {
+      "src": "screenshots/tv-subscription-180.webp",
+      "caption": "Your subscription at a glance"
+    },
+    {
+      "src": "screenshots/tv-ending-180.webp",
+      "caption": "A reminder before your plan ends, with one-tap renew"
+    },
+    {
+      "src": "screenshots/tv-renew-180.webp",
+      "caption": "Renew in one tap: your plan and M-Pesa number are ready"
+    }
+  ],
+  "desktop": [
+    {
+      "src": "screenshots/desktop-welcome-180.webp",
+      "caption": "Welcome: create an account or sign in"
+    },
+    {
+      "src": "screenshots/desktop-register-180.webp",
+      "caption": "Create your account, with a referral code if you have one"
+    },
+    {
+      "src": "screenshots/desktop-verify-180.webp",
+      "caption": "Confirm your email with a 4-digit code"
+    },
+    {
+      "src": "screenshots/desktop-key-180.webp",
+      "caption": "Optional: create a server key to sync across your devices"
+    },
+    {
+      "src": "screenshots/desktop-plans-180.webp",
+      "caption": "Choose a plan and pay with M-Pesa"
+    },
+    {
+      "src": "screenshots/desktop-home-180.webp",
+      "caption": "Choose Football or Movies and shows; the one you used last is lit"
+    },
+    {
+      "src": "screenshots/desktop-football-180.webp",
+      "caption": "Football: what’s live now and today’s fixtures"
+    },
+    {
+      "src": "screenshots/desktop-match-180.webp",
+      "caption": "A match: live score, key moments and stats, and Watch when there’s a stream"
+    },
+    {
+      "src": "screenshots/desktop-league-180.webp",
+      "caption": "A league’s whole round, by day"
+    },
+    {
+      "src": "screenshots/desktop-listing-trending-180.webp",
+      "caption": "Browse what’s trending, with no ads"
+    },
+    {
+      "src": "screenshots/desktop-listing-awards-180.webp",
+      "caption": "Award-winning films and shows"
+    },
+    {
+      "src": "screenshots/desktop-subscription-180.webp",
+      "caption": "Your subscription at a glance"
+    },
+    {
+      "src": "screenshots/desktop-ending-180.webp",
+      "caption": "A reminder before your plan ends, with one-tap renew"
+    },
+    {
+      "src": "screenshots/desktop-renew-180.webp",
+      "caption": "Renew in one tap: your plan and M-Pesa number are ready"
+    }
+  ]
+}

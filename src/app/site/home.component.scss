@@ -60,19 +60,32 @@ h1 .neon {
 @keyframes settle { from { transform: scale(1.08); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .hero-bg { animation: none; } }
 
-/* What's on: kinds of film and show as tiles, the last one in the brand colour. */
-.tiles {
-  list-style: none; margin: 32px 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+/* The two sides, drawn like the app's own home tiles: a line drawing in each side's colour at the
+   top, then what's in it. Side by side, stacked on phones. */
+.halves { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 36px; }
+.half {
+  --accent: var(--cyan); --tint: #03161b; --accent-line: rgba(0, 229, 255, 0.4);
+  position: relative; overflow: hidden; isolation: isolate;
+  padding: clamp(150px, 17vw, 200px) clamp(22px, 3vw, 32px) clamp(24px, 3vw, 32px);
+  border: 1px solid var(--line); border-radius: 22px;
+  background: linear-gradient(160deg, var(--tint), var(--card) 60%);
 }
-.tiles li {
-  display: flex; align-items: center; justify-content: center; text-align: center; min-height: 112px; padding: 18px;
-  border-radius: 22px; border: 1px solid var(--line); background: linear-gradient(180deg, var(--card-2), var(--card));
-  font-size: clamp(19px, 2.2vw, 26px); font-weight: 700; letter-spacing: -0.01em;
+.half.movies { --accent: var(--magenta); --tint: #170a1d; --accent-line: rgba(224, 64, 251, 0.4); }
+.half .scene {
+  position: absolute; z-index: -1; top: 0; left: 0; width: 100%; height: clamp(170px, 19vw, 220px);
+  color: var(--accent); opacity: 0.5;
+  -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent);
+  mask-image: linear-gradient(180deg, #000 55%, transparent);
 }
-.tiles li.more { border-color: var(--magenta); background: #12101c; gap: 12px; font-weight: 500; }
-.kinds .section-lede { margin-top: 22px; }
-.tiles li.more span { color: var(--magenta); font-size: 1.4em; line-height: 1; font-weight: 400; }
+.half h3 { font-size: clamp(24px, 2.6vw, 32px); font-weight: 700; letter-spacing: -0.02em; }
+.half p { margin-top: 10px; color: #c9c9d3; font-size: 16px; max-width: 46ch; }
+.chips { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li {
+  padding: 7px 14px; border-radius: 999px; font-size: 14px; font-weight: 500;
+  border: 1px solid var(--line); background: rgba(0, 0, 0, 0.35);
+}
+.chips li.more { border-color: var(--accent-line); color: var(--accent); }
+.sides > .section-lede:last-child { margin-top: 22px; }
 
 /* The story: the problem in a quiet paragraph, then what Blendy does about it, given room. */
 .story-text { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: end; }
@@ -205,8 +218,7 @@ h1 .neon {
   .hide-s { display: none; }
   .facts { grid-template-columns: 1fr; }
   .clears { grid-template-columns: 1fr; }
-  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .tiles li { min-height: 88px; border-radius: 18px; }
+  .halves { grid-template-columns: 1fr; gap: 12px; }
   .steps ol { grid-template-columns: 1fr; }
   .file { grid-template-columns: 44px 1fr; }
   .file .btn, .file .soon { grid-column: 1 / -1; }
