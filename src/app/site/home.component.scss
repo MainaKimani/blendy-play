@@ -205,7 +205,7 @@ h1 .neon {
   .clears { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   main > section.hero { align-items: flex-end; min-height: min(92svh, 860px); }
   .story-text { grid-template-columns: 1fr; gap: 18px; }
-  .hero-bg { object-position: 78% 20%; }
+  .hero-bg { object-position: 97% 20%; }
   .hero::before {
     background:
       linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0, rgba(0, 0, 0, 0) 140px),
